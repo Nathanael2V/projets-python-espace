@@ -53,7 +53,10 @@ for i in range(500):
 
 #affichage des trajectoires
 plt.plot(X_p, Y_p)
+plt.scatter(X_p[::10], Y_p[::10])
+
 plt.plot(X_s, Y_s)
+plt.scatter(X_s[::10], Y_s[::10])
 
 plt.title("Simulation Trajectoire Sonde")
 plt.grid()
