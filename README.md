@@ -4,7 +4,7 @@ Simulations simple en 2D réalisées en Python (`math` et `matplotlib`) sur la t
 
 ---
 
-## 1.Trajectoire sonde par apport à une planète 
+## 1.Trajectoire sonde par rapport à une planète 
 **Fichier :** `Projet-trajectoire-sonde.py`
 
 * **Principe :** Une sonde croise la trajectoire d'une planète en mouvement. À chaque intervalle de temps (`dt`), le programme calcule la distance entre les deux astres avec Pythagore et l'attraction gravitationnelle subie par la sonde.
