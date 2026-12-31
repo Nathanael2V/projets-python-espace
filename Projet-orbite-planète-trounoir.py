@@ -3,10 +3,10 @@ import matplotlib.pyplot as plt
 
 #constantes physiques
 g = 1
-M_trouenoir = 250
+M_trounoir = 250
 dt = 0.02
 
-#données tou noir
+#données trou noir
 x_trounoir = 0
 y_trounoir = 0
 
@@ -31,7 +31,7 @@ for i in range(2000):
         break
 
     #calcul attraction
-    a = (g * M_trouenoir) / (d**2)
+    a = (g * M_trounoir) / (d**2)
     ax = -a * (x_planète / d)
     ay = -a * (y_planète / d)
 
