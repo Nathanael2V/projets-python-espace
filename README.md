@@ -1,6 +1,6 @@
 # projets-python-espace
 
-Simulations simple en 2D réalisées en Python (`math` et `matplotlib`) sur la trajectoire d'une sonde par rapport à une planète et l'orbite d'une planète par apport à un trou noir
+Simulations simples en 2D réalisées en Python (`math` et `matplotlib`) sur la trajectoire d'une sonde par rapport à une planète et l'orbite d'une planète par rapport à un trou noir
 
 ---
 
@@ -34,7 +34,7 @@ Vitesse forte : <img width="797" height="672" alt="2 2" src="https://github.com/
 
 ## Comment lancer les scripts ?
 
-Il faut avoir python d'installé et ces scripts requièrent la bibliotèque `matplotlib`.
+Il faut avoir python d'installé et ces scripts requièrent la bibliothèque `matplotlib`.
 
 
 
