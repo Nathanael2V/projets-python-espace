@@ -20,8 +20,8 @@ Simulations simples en 2D réalisées en Python (`math` et `matplotlib`) sur la 
 **Fichier :** `Projet-orbite-planète-trounoir.py`
 
 * **Principe :** Une planète est lancée près d'un trou noir massif fixe au centre `(0, 0)`. En changeant sa vitesse de départ, on peut tester plusieurs cas.
-* **Observation :** Plus la vitesse initiale de la planète est élevée plus l'impact du trou noir semble faible sur son orbite, quand la vitesse est trop faible, la planète se fait engloutir par le trou noir.
-* **Limites :** La simulation est simplifiée, en 2D et n'utilise pas la théorie de la relativité générale.
+* **Observation :** Plus la vitesse initiale de la planète est élevée plus l'impact du trou noir semble faible sur son orbite, quand la vitesse est trop faible, la planète fonce vers le centre du troue noir et par conséquent la simulation s'arrête.
+* **Limites :** La simulation est simplifiée, en 2D, n'utilise pas la théorie de la relativité générale et fonctionne par petits pas de temps fixes (dt).
 
 Vitesse faible : <img width="796" height="672" alt="image" src="https://github.com/user-attachments/assets/b26d5105-4c27-4204-8a44-954f305248f9" />
 
